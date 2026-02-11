@@ -1,0 +1,36 @@
+{
+  "name": "teamagents-gui",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-only web application for observing multi-agent team activity in real-time",
+  "scripts": {
+    "install:all": "./scripts/install.sh",
+    "dev": "./scripts/dev.sh",
+    "build": "./scripts/build.sh",
+    "start": "./scripts/start.sh",
+    "lint": "pnpm -r lint",
+    "format": "pnpm -r format",
+    "test": "pnpm -r test",
+    "clean": "pnpm -r exec rm -rf node_modules dist && rm -rf node_modules"
+  },
+  "keywords": [
+    "teamagents",
+    "multi-agent",
+    "dashboard",
+    "real-time",
+    "local-first"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@8.15.0",
+  "devDependencies": {
+    "eslint": "^8.56.0",
+    "prettier": "^3.1.1",
+    "typescript": "^5.3.3",
+    "concurrently": "^8.2.2"
+  }
+}
